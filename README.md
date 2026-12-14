@@ -47,3 +47,6 @@ Academic Year: 2024-2025
 - Additional page replacement algorithms
 - Simulation report export
 - Advanced performance analysis
+## Live Demo
+
+[Click here to launch the Virtual Memory Simulator](https://srichaitanya36.github.io/virtual-memory-simulator/)
